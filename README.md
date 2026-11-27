@@ -58,7 +58,7 @@ analytics, automation, training, and collaboration.
 
 ## 📄 Resume
 
-A copy of my resume is available in the [here](./resume/Curtis_Kingery_Resume.pdf).
+A copy of my resume is available [here](./resume/Curtis_Kingery_Resume.pdf).
 
 ------------------------------------------------------------------------
 
